@@ -1,0 +1,32 @@
+---
+# Vault file for sensitive credentials
+# This is a template - replace with actual values and encrypt with ansible-vault
+
+# General credentials
+vault_admin_password: "{{ vault_admin_password | default('r3dh4t7!') }}"
+
+# Red Hat credentials
+vault_redhat_username: "{{ vault_redhat_username | default('r3dh4t7!') }}"
+vault_redhat_password: "{{ vault_redhat_password | default('r3dh4t7!') }}"
+vault_redhat_pool_id: "{{ vault_redhat_pool_id | default('r3dh4t7!') }}"
+vault_redhat_token: "{{ vault_redhat_token | default('r3dh4t7!') }}"
+vault_rh_credentials_token: "{{ vault_rh_credentials_token | default('r3dh4t7!') }}"
+
+# Satellite credentials
+vault_satellite_admin_password: "{{ vault_satellite_admin_password | default('r3dh4t7!') }}"
+
+# Ansible credentials
+vault_ansible_admin_password: "{{ vault_ansible_admin_password | default('r3dh4t7!') }}"
+vault_ansible_galaxy_token: "{{ vault_ansible_galaxy_token | default('r3dh4t7!') }}"
+
+# GitHub credentials
+vault_github_token: "{{ vault_github_token | default('r3dh4t7!') }}"
+vault_github_username: "{{ vault_github_username | default('r3dh4t7!') }}"
+
+# Additional secrets
+vault_aws_access_key: "{{ vault_aws_access_key | default('r3dh4t7!') }}"
+vault_aws_secret_key: "{{ vault_aws_secret_key | default('r3dh4t7!') }}"
+vault_azure_client_id: "{{ vault_azure_client_id | default('r3dh4t7!') }}"
+vault_azure_client_secret: "{{ vault_azure_client_secret | default('r3dh4t7!') }}"
+vault_azure_tenant_id: "{{ vault_azure_tenant_id | default('r3dh4t7!') }}"
+vault_azure_subscription_id: "{{ vault_azure_subscription_id | default('r3dh4t7!') }}"
